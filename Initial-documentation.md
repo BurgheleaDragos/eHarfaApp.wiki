@@ -193,4 +193,8 @@
 <li>[ ] Teme de culoare zi/noapte + personalizabile</li>
 <li>[ ] Setări: cont, text, culori, font</li>
 <li>[ ] Feedback prin email din aplicație</li>
-</ul></body></html>
+</ul>
+
+Document original:
+[Indicații eHarfa - 12.07.2025.docx](https://github.com/user-attachments/files/31576848/Indicatii.eHarfa.-.12.07.2025.docx)
+</body></html>
